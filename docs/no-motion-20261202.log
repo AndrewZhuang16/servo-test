@@ -1,0 +1,80 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1050
+load:0x403c8700,len:0xcf0
+load:0x403cb700,len:0x30e4
+entry 0x403c889c
+�PWM GPIO7 channel=0 attached=1 freq=0Hz
+PWM GPIO8 channel=2 attached=1 freq=0Hz
+IMU policy controller: SDA=4 SCL=5 servos=7,8
+I2C scan: SDA=4 SCL=5 levels=1,1
+I2C ACK at 0x4B
+I2C scan complete: 1 device(s)
+SH2 product: part=10003676 version=2.6 patch=6
+BNO08x ready at 0x4B: SH2 gravity/gyro/accel 100Hz
+AUTO WAIT: waiting for calibrated IMU; fallen startup supported. +/-90 degrees. s=disable
+HOLD auto=WAIT imu=0 g=[0.000,0.000,0.000] gyro=[0.000,0.000,0.000] cal(G,A)=0,0 action=[0.000,0.000] target_deg=[-0.0,-0.0] pwm=[1206,1206] hz=[50,50]
+AUTO ARMED: IMU ready; fallen for 300ms starts recovery. s=disable
+HOLD auto=ARMED imu=1 g=[0.000,0.000,-1.000] gyro=[0.002,-0.002,0.000] cal(G,A)=3,2 action=[0.010,0.024] target_deg=[-0.0,-0.0] pwm=[1206,1206] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.010,-0.999,-0.034] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.542,-0.040] target_deg=[-0.0,-0.0] pwm=[1206,1206] hz=[50,50]
+AUTO RUN: fall detected, 10 seconds, +/-90 degree recovery limits. s=stop
+RUN auto=WAIT imu=1 g=[-0.010,-0.999,-0.035] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[1.000,-0.004] target_deg=[-0.0,-0.0] pwm=[1206,1206] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.011,-0.960,-0.278] gyro=[-2.684,0.297,0.055] cal(G,A)=3,2 action=[1.000,0.059] target_deg=[43.2,2.8] pwm=[914,1186] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.012,-0.582,-0.813] gyro=[-1.332,0.539,0.777] cal(G,A)=3,2 action=[1.000,-0.005] target_deg=[77.7,3.8] pwm=[550,1174] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.013,0.026,-1.000] gyro=[0.023,-0.033,-0.047] cal(G,A)=3,2 action=[-1.000,0.078] target_deg=[75.0,5.5] pwm=[573,1159] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.015,0.027,-1.000] gyro=[-0.465,-0.025,0.072] cal(G,A)=3,2 action=[-1.000,-0.023] target_deg=[31.8,5.9] pwm=[937,1156] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.017,0.029,-0.999] gyro=[-0.084,0.010,0.266] cal(G,A)=3,2 action=[-0.748,-0.079] target_deg=[-9.1,3.3] pwm=[1283,1178] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.019,0.032,-0.999] gyro=[0.006,-0.006,0.000] cal(G,A)=3,2 action=[0.219,-0.079] target_deg=[-12.1,0.3] pwm=[1308,1203] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.021,0.033,-0.999] gyro=[0.080,-0.016,-0.004] cal(G,A)=3,2 action=[0.203,-0.037] target_deg=[0.6,-1.9] pwm=[1216,1220] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.020,0.033,-0.999] gyro=[0.008,0.021,0.002] cal(G,A)=3,2 action=[-0.077,-0.011] target_deg=[0.9,-2.5] pwm=[1198,1227] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.020,0.033,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.055,0.003] target_deg=[-3.0,-2.5] pwm=[1227,1227] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.024,0.038,-0.999] gyro=[0.006,-0.006,-0.002] cal(G,A)=3,2 action=[0.027,-0.003] target_deg=[-2.8,-2.5] pwm=[1231,1227] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.023,0.036,-0.999] gyro=[0.057,-0.084,0.775] cal(G,A)=3,2 action=[0.014,-0.010] target_deg=[-2.2,-2.9] pwm=[1225,1230] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.021,0.066,-0.998] gyro=[-0.191,0.018,0.883] cal(G,A)=3,2 action=[0.017,-0.005] target_deg=[-1.4,-3.3] pwm=[1219,1234] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.050,0.082,-0.995] gyro=[-0.135,0.625,0.293] cal(G,A)=3,2 action=[-0.030,-0.036] target_deg=[-2.1,-3.8] pwm=[1224,1238] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.117,0.039,-0.992] gyro=[-0.410,0.482,0.025] cal(G,A)=3,2 action=[0.036,-0.117] target_deg=[-4.0,-6.2] pwm=[1242,1250] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.034,0.052,-0.998] gyro=[-0.107,-0.012,-0.875] cal(G,A)=3,2 action=[0.012,-0.074] target_deg=[-2.0,-9.7] pwm=[1223,1288] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.033,0.050,-0.998] gyro=[0.049,0.045,0.006] cal(G,A)=3,2 action=[-0.049,0.058] target_deg=[-3.9,-9.0] pwm=[1239,1282] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.030,0.047,-0.998] gyro=[-0.004,0.014,-0.002] cal(G,A)=3,2 action=[0.025,0.059] target_deg=[-3.6,-6.2] pwm=[1236,1258] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[0.021,0.029] target_deg=[-2.3,-4.4] pwm=[1225,1243] hz=[50,50]
+RUN auto=WAIT imu=1 g=[-0.027,0.037,-0.999] gyro=[0.004,-0.004,0.000] cal(G,A)=3,2 action=[0.001,0.010] target_deg=[-1.9,-3.7] pwm=[1222,1237] hz=[50,50]
+STOP: IMU upright and still for 1s; holding last PWM target
+AUTO ARMED: IMU ready; fallen for 300ms starts recovery. s=disable
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,-0.002,-0.002] cal(G,A)=3,2 action=[-0.009,-0.000] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,-0.002] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.002,0.002,-0.002] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,-0.002,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.036,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[-0.002,0.002,0.000] cal(G,A)=3,2 action=[-0.007,-0.003] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.003] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[-0.002,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.002,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[-0.002,0.000,-0.002] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[-0.002,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.036,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.002,0.000,0.002] cal(G,A)=3,2 action=[-0.007,-0.003] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.036,-0.999] gyro=[0.002,0.000,-0.002] cal(G,A)=3,2 action=[-0.006,-0.003] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.007,-0.002] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.027,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]
+HOLD auto=ARMED imu=1 g=[-0.028,0.037,-0.999] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.008,-0.001] target_deg=[-1.9,-3.6] pwm=[1222,1236] hz=[50,50]

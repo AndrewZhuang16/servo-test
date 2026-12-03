@@ -1,0 +1,194 @@
+[
+  {
+    "limit_deg": 15,
+    "direction": "front",
+    "success": false,
+    "peak_target_deg": [
+      14.999999999999998,
+      14.999999999999998
+    ],
+    "saturation_steps": 199,
+    "steps": 200,
+    "tilt_deg": 89.80153071348346
+  },
+  {
+    "limit_deg": 15,
+    "direction": "back",
+    "success": false,
+    "peak_target_deg": [
+      14.999999999999998,
+      14.999999999999998
+    ],
+    "saturation_steps": 199,
+    "steps": 200,
+    "tilt_deg": 89.77234375867366
+  },
+  {
+    "limit_deg": 15,
+    "direction": "left",
+    "success": false,
+    "peak_target_deg": [
+      14.999999999999998,
+      1.6254181257234483
+    ],
+    "saturation_steps": 199,
+    "steps": 200,
+    "tilt_deg": 84.96223498169675
+  },
+  {
+    "limit_deg": 15,
+    "direction": "right",
+    "success": false,
+    "peak_target_deg": [
+      14.999999999999998,
+      11.884198281181664
+    ],
+    "saturation_steps": 199,
+    "steps": 200,
+    "tilt_deg": 87.52151546007214
+  },
+  {
+    "limit_deg": 30,
+    "direction": "front",
+    "success": false,
+    "peak_target_deg": [
+      29.999999999999996,
+      29.999999999999996
+    ],
+    "saturation_steps": 197,
+    "steps": 200,
+    "tilt_deg": 79.33851015400495
+  },
+  {
+    "limit_deg": 30,
+    "direction": "back",
+    "success": false,
+    "peak_target_deg": [
+      29.999999999999996,
+      29.999999999999996
+    ],
+    "saturation_steps": 197,
+    "steps": 200,
+    "tilt_deg": 79.52265593781472
+  },
+  {
+    "limit_deg": 30,
+    "direction": "left",
+    "success": false,
+    "peak_target_deg": [
+      29.999999999999996,
+      2.791451510980142
+    ],
+    "saturation_steps": 197,
+    "steps": 200,
+    "tilt_deg": 71.48283189793047
+  },
+  {
+    "limit_deg": 30,
+    "direction": "right",
+    "success": false,
+    "peak_target_deg": [
+      29.999999999999996,
+      10.056764082599669
+    ],
+    "saturation_steps": 197,
+    "steps": 200,
+    "tilt_deg": 74.20378864783584
+  },
+  {
+    "limit_deg": 45,
+    "direction": "front",
+    "success": false,
+    "peak_target_deg": [
+      45.0,
+      45.0
+    ],
+    "saturation_steps": 195,
+    "steps": 200,
+    "tilt_deg": 64.59169931693144
+  },
+  {
+    "limit_deg": 45,
+    "direction": "back",
+    "success": false,
+    "peak_target_deg": [
+      45.0,
+      45.0
+    ],
+    "saturation_steps": 195,
+    "steps": 200,
+    "tilt_deg": 65.57055928785176
+  },
+  {
+    "limit_deg": 45,
+    "direction": "left",
+    "success": false,
+    "peak_target_deg": [
+      45.0,
+      2.8384889854094384
+    ],
+    "saturation_steps": 195,
+    "steps": 200,
+    "tilt_deg": 57.01221634958594
+  },
+  {
+    "limit_deg": 45,
+    "direction": "right",
+    "success": false,
+    "peak_target_deg": [
+      45.0,
+      8.164006483068095
+    ],
+    "saturation_steps": 195,
+    "steps": 200,
+    "tilt_deg": 59.94163458442552
+  },
+  {
+    "limit_deg": 90,
+    "direction": "front",
+    "success": true,
+    "peak_target_deg": [
+      58.67441695435812,
+      90.0
+    ],
+    "saturation_steps": 5,
+    "steps": 66,
+    "tilt_deg": 0.0007714604370187674
+  },
+  {
+    "limit_deg": 90,
+    "direction": "back",
+    "success": true,
+    "peak_target_deg": [
+      57.25565607906727,
+      90.0
+    ],
+    "saturation_steps": 5,
+    "steps": 60,
+    "tilt_deg": 0.0007990390880454409
+  },
+  {
+    "limit_deg": 90,
+    "direction": "left",
+    "success": true,
+    "peak_target_deg": [
+      86.6528990375647,
+      5.869583894622752
+    ],
+    "saturation_steps": 0,
+    "steps": 63,
+    "tilt_deg": 0.0018119719980481323
+  },
+  {
+    "limit_deg": 90,
+    "direction": "right",
+    "success": true,
+    "peak_target_deg": [
+      87.97690832703795,
+      14.29046685546415
+    ],
+    "saturation_steps": 0,
+    "steps": 64,
+    "tilt_deg": 0.0008054547819479755
+  }
+]

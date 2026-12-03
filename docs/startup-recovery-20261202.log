@@ -1,0 +1,74 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1050
+load:0x403c8700,len:0xcf0
+load:0x403cb700,len:0x30e4
+entry 0x403c889c
+�IMU policy controller: SDA=4 SCL=5 servos=7,8
+I2C scan: SDA=4 SCL=5 levels=0,1
+I2C scan complete: 0 device(s)
+BNO055 probe 0x28: read=0 CHIP_ID=0x00 (expected 0xA0)
+BNO055 probe 0x29: read=0 CHIP_ID=0x00 (expected 0xA0)
+IMU startup attempt 1/3 failed
+I2C scan: SDA=4 SCL=5 levels=1,1
+I2C scan complete: 0 device(s)
+BNO055 probe 0x28: read=0 CHIP_ID=0x00 (expected 0xA0)
+BNO055 probe 0x29: read=0 CHIP_ID=0x00 (expected 0xA0)
+IMU startup attempt 2/3 failed
+I2C scan: SDA=4 SCL=5 levels=1,1
+I2C ACK at 0x4B
+I2C scan complete: 1 device(s)
+SH2 product: part=10003676 version=2.6 patch=6
+BNO08x ready at 0x4B: SH2 gravity/gyro/accel 100Hz
+AUTO WAIT: waiting for calibrated IMU; fallen startup supported. +/-90 degrees. s=disable
+HOLD auto=WAIT imu=0 g=[0.000,0.000,0.000] gyro=[0.000,0.000,0.000] cal(G,A)=0,0 action=[0.000,0.000] target_deg=[0.0,0.0]
+AUTO ARMED: IMU ready; fallen for 300ms starts recovery. s=disable
+HOLD auto=ARMED imu=1 g=[0.000,0.000,-1.000] gyro=[-0.002,0.000,0.002] cal(G,A)=3,2 action=[0.010,0.024] target_deg=[0.0,0.0]
+HOLD auto=ARMED imu=1 g=[-0.019,-1.000,0.012] gyro=[-0.002,0.000,0.000] cal(G,A)=3,2 action=[1.000,-0.099] target_deg=[0.0,0.0]
+AUTO RUN: fall detected, 10 seconds, +/-90 degree recovery limits. s=stop
+RUN auto=WAIT imu=1 g=[-0.019,-1.000,0.011] gyro=[0.010,-0.006,0.000] cal(G,A)=3,2 action=[1.000,0.064] target_deg=[17.3,1.2]
+RUN auto=WAIT imu=1 g=[-0.022,-0.927,0.374] gyro=[1.689,0.027,-0.010] cal(G,A)=3,2 action=[1.000,0.062] target_deg=[51.8,3.5]
+RUN auto=WAIT imu=1 g=[-0.238,-0.770,0.592] gyro=[-0.018,-0.057,-0.039] cal(G,A)=3,2 action=[0.745,-0.073] target_deg=[90.0,4.1]
+RUN auto=WAIT imu=1 g=[-0.239,-0.772,0.590] gyro=[-0.059,0.025,-0.137] cal(G,A)=3,2 action=[-0.143,-0.311] target_deg=[88.2,-5.6]
+RUN auto=WAIT imu=1 g=[-0.240,-0.783,0.574] gyro=[-0.252,-0.066,0.004] cal(G,A)=3,2 action=[-0.070,-0.265] target_deg=[82.2,-18.6]
+RUN auto=WAIT imu=1 g=[-0.224,-0.800,0.556] gyro=[-0.123,-0.068,-0.156] cal(G,A)=3,2 action=[0.059,-0.133] target_deg=[83.3,-26.6]
+RUN auto=WAIT imu=1 g=[-0.220,-0.804,0.553] gyro=[-0.008,-0.006,0.008] cal(G,A)=3,2 action=[0.034,-0.047] target_deg=[85.0,-29.3]
+RUN auto=WAIT imu=1 g=[-0.215,-0.806,0.551] gyro=[0.000,0.000,-0.002] cal(G,A)=3,2 action=[-0.007,0.001] target_deg=[85.2,-29.9]
+RUN auto=WAIT imu=1 g=[-0.216,-0.809,0.546] gyro=[0.002,0.000,0.000] cal(G,A)=3,2 action=[-0.000,0.008] target_deg=[85.0,-29.5]
+RUN auto=WAIT imu=1 g=[-0.217,-0.809,0.547] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.008,0.003] target_deg=[85.2,-29.4]
+RUN auto=WAIT imu=1 g=[-0.216,-0.809,0.547] gyro=[0.002,0.000,0.000] cal(G,A)=3,2 action=[-0.002,0.003] target_deg=[85.3,-29.4]
+RUN auto=WAIT imu=1 g=[-0.215,-0.809,0.548] gyro=[0.002,-0.002,-0.002] cal(G,A)=3,2 action=[-0.005,0.004] target_deg=[85.3,-29.4]
+RUN auto=WAIT imu=1 g=[-0.215,-0.809,0.548] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[-0.005,0.006] target_deg=[85.2,-29.3]
+RUN auto=WAIT imu=1 g=[-0.214,-0.809,0.548] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[-0.004,0.005] target_deg=[85.2,-29.0]
+RUN auto=WAIT imu=1 g=[-0.214,-0.809,0.548] gyro=[-0.002,0.002,0.000] cal(G,A)=3,2 action=[-0.004,0.004] target_deg=[85.2,-29.0]
+RUN auto=WAIT imu=1 g=[-0.213,-0.808,0.549] gyro=[-0.053,-0.324,0.262] cal(G,A)=3,2 action=[-0.003,0.003] target_deg=[85.2,-29.0]
+RUN auto=WAIT imu=1 g=[-0.212,-0.806,0.552] gyro=[0.027,0.098,-0.047] cal(G,A)=3,2 action=[0.002,0.010] target_deg=[85.3,-28.7]
+RUN auto=WAIT imu=1 g=[-0.211,-0.807,0.552] gyro=[0.004,0.006,0.008] cal(G,A)=3,2 action=[-0.015,0.005] target_deg=[84.9,-28.5]
+RUN auto=WAIT imu=1 g=[-0.210,-0.807,0.552] gyro=[-0.006,-0.008,-0.008] cal(G,A)=3,2 action=[-0.001,0.005] target_deg=[84.7,-28.5]
+RUN auto=WAIT imu=1 g=[-0.207,-0.809,0.550] gyro=[0.002,0.000,0.000] cal(G,A)=3,2 action=[0.005,0.006] target_deg=[84.7,-28.4]
+RUN auto=WAIT imu=1 g=[-0.207,-0.809,0.550] gyro=[-0.002,0.000,0.000] cal(G,A)=3,2 action=[0.005,0.008] target_deg=[84.7,-28.0]
+RUN auto=WAIT imu=1 g=[-0.207,-0.809,0.550] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.005,0.006] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.809,0.550] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[0.004,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.809,0.550] gyro=[-0.002,0.002,0.000] cal(G,A)=3,2 action=[0.004,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.809,0.550] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.003,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.809,0.550] gyro=[0.000,0.000,0.002] cal(G,A)=3,2 action=[0.003,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,-0.002,0.000] cal(G,A)=3,2 action=[0.003,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,-0.002] cal(G,A)=3,2 action=[0.002,0.001] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.809,0.550] gyro=[0.000,0.002,0.000] cal(G,A)=3,2 action=[0.002,0.001] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.207,-0.809,0.550] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.003,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.207,-0.809,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.002,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.207,-0.809,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.002,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.002,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.001,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.002,0.001] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.002,0.001] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.207,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.002,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.001,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.207,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.001,0.002] target_deg=[84.8,-27.6]
+RUN auto=WAIT imu=1 g=[-0.207,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.001,0.002] target_deg=[84.8,-27.6]
+STOP: 10 second limit; holding last PWM target
+HOLD auto=OFF imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.001,0.002] target_deg=[84.8,-27.6]
+HOLD auto=OFF imu=1 g=[-0.208,-0.808,0.551] gyro=[0.000,0.000,0.000] cal(G,A)=3,2 action=[0.001,0.002] target_deg=[84.8,-27.6]
